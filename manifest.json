@@ -1,0 +1,36 @@
+{
+  "required_api_version": "2",
+  "name": "Spellchecker (LanguageTool)",
+  "description": "Spellcheck text via public LanguageTool API and copy corrected text to clipboard",
+  "developer_name": "Neyman Roman",
+  "icon": "images/icon.png",
+  "options": {
+    "query_debounce": 0.2
+  },
+  "preferences": [
+    {
+      "id": "spell_keyword",
+      "type": "keyword",
+      "name": "Spell",
+      "description": "Type this keyword to spellcheck text",
+      "default_value": "spell"
+    },
+    {
+      "id": "language",
+      "type": "select",
+      "name": "Language",
+      "description": "Language sent to LanguageTool API",
+      "default_value": "en-US",
+      "options": [
+        {
+          "value": "en-US",
+          "text": "English (US)"
+        },
+        {
+          "value": "ru-RU",
+          "text": "Russian"
+        }
+      ]
+    }
+  ]
+}
